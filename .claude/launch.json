@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "kuzi-mockup",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8788",
+        "--directory",
+        "/Users/jongwan/.gstack/projects/kuzi-market/designs/html-mockup-20260426"
+      ],
+      "port": 8788
+    }
+  ]
+}
