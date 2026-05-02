@@ -1,0 +1,10 @@
+node_modules
+.next
+.DS_Store
+*.tsbuildinfo
+.env*.local
+
+# worktrees
+.claude/worktrees/
+
+# package locks at root (we use per-app lock for now)

@@ -1,0 +1,65 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand */
+  --brand: #7132f5;
+  --brand-dark: #5741d8;
+  --brand-deep: #5b1ecf;
+  --brand-subtle: rgba(133, 91, 251, 0.16);
+
+  /* Text */
+  --text: #101114;
+  --text-secondary: #686b82;
+  --text-muted: #9497a9;
+
+  /* Surface */
+  --surface: #ffffff;
+  --surface-alt: #f7f7f9;
+
+  /* Border */
+  --border: #dedee5;
+  --border-strong: #686b82;
+
+  /* Semantic */
+  --success: #149e61;
+  --success-bg: rgba(20, 158, 97, 0.16);
+  --success-text: #026b3f;
+  --error: #e0344b;
+  --warn: #d4a35a;
+
+  /* Shadow */
+  --shadow-subtle: rgba(0, 0, 0, 0.03) 0px 4px 24px;
+  --shadow-micro: rgba(16, 24, 40, 0.04) 0px 1px 4px;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--surface);
+  color: var(--text);
+  font-family: 'Kraken-Product', 'Pretendard', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-feature-settings: 'tnum';
+}
+
+*:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
